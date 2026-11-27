@@ -8,6 +8,7 @@ import { Field } from "@/components/ui/Field";
 import { registerStudent } from "../auth.service";
 import { readRequiredField, validateNewPassword, validateStudentEmail } from "../auth.validation";
 import { useSubmission } from "../hooks/useSubmission";
+import { AccountTypeSelector } from "./AccountTypeSelector";
 import { FormFeedback } from "./FormFeedback";
 import styles from "./auth.module.css";
 
@@ -31,13 +32,7 @@ export function StudentRegistrationForm(): ReactElement {
   return (
     <div className={styles.cardContent}>
       <div className={styles.cardHeading}><h2>Create your account</h2><p>One profile. More possibilities.</p></div>
-      <div className={styles.accountType}>
-        <span className={styles.fieldLabel} id="account-type-label">Account type</span>
-        <nav className={styles.accountChoices} aria-labelledby="account-type-label">
-          <Link href="/sign-up" aria-current="page" className={styles.selectedChoice}>Student</Link>
-          <Link href="/contributor/request-access">Contributor</Link>
-        </nav>
-      </div>
+      <AccountTypeSelector currentRole="student" />
       <form className={styles.form} onSubmit={handleSubmit} aria-busy={state.status === "submitting"}>
         <Field id="email" name="email" label="ITB email" type="email" placeholder="Enter your ITB email" autoComplete="username" required />
         <Field id="password" name="password" label="Password" type="password" placeholder="Create password" autoComplete="new-password" minLength={8} hint="Use at least 8 characters." required />
