@@ -1,0 +1,31 @@
+:root {
+  --color-bg: #f1f5f4;
+  --color-white: #ffffff;
+  --color-ink: #18342d;
+  --color-muted: #61736d;
+  --color-line: #d9e4de;
+  --color-accent: #176b54;
+  --color-dark: #103e34;
+  --color-mint: #e4f4eb;
+  --color-gold: #f7e8c7;
+  --color-warn: #9a5a15;
+  --color-not-met-bg: #fce8e6;
+  --color-not-met: #b42318;
+  --color-unknown-bg: #eef2f6;
+  --color-unknown: #475467;
+  --color-clash-bg: #fff1db;
+  --color-clash: #b54708;
+  --font-body: "Inter", sans-serif;
+  --text-page: 1.875rem;
+  --text-section: 1.375rem;
+  --text-opportunity: 1.1875rem;
+  --text-body: 0.875rem;
+  --text-label: 0.8125rem;
+  --text-status: 0.75rem;
+  --radius-button: 0.75rem;
+  --radius-input: 0.625rem;
+  --radius-card: 1.25rem;
+  --radius-row: 0.4375rem;
+  --control-button-height: 2.75rem;
+  --control-input-height: 2.875rem;
+}
