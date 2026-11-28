@@ -37,6 +37,7 @@ export function SignInForm(): ReactElement {
         <ButtonLink href="/sign-up" variant="secondary">Create student account</ButtonLink>
       </div>
       <Link className={styles.textLink} href="/contributor/request-access">Request contributor access</Link>
+      <Link className={styles.subtleLink} href="/home">Explore student preview</Link>
     </div>
   );
 }

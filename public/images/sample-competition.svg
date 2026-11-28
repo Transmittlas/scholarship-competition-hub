@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="760" viewBox="0 0 600 760">
+  <rect width="600" height="760" fill="#103e34"/>
+  <circle cx="510" cy="200" r="180" fill="#176b54"/>
+  <circle cx="550" cy="700" r="230" fill="#1c5848"/>
+  <text x="45" y="65" font-family="Arial,sans-serif" font-size="19" letter-spacing="3" fill="#b4d9c9">MATCH · DESIGN SAMPLE</text>
+  <path d="M292 146c-60 0-97 62-66 112 10 16 30 32 30 51h72c0-20 20-35 30-51 31-50-6-112-66-112ZM260 332h64m-55 24h46" fill="none" stroke="#f0c960" stroke-width="9" stroke-linecap="round"/>
+  <text x="45" y="455" font-family="Arial,sans-serif" font-size="59" font-weight="700" fill="white">Small ideas.</text>
+  <text x="45" y="527" font-family="Arial,sans-serif" font-size="59" font-weight="700" fill="white">Big impact.</text>
+  <text x="45" y="588" font-family="Arial,sans-serif" font-size="24" fill="#c5ded2">Student innovation challenge</text>
+  <rect x="45" y="650" width="310" height="48" rx="24" fill="#e4f4eb"/>
+  <text x="66" y="681" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#103e34">ILLUSTRATIVE OPPORTUNITY</text>
+</svg>

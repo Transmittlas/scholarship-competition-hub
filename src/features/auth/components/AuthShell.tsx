@@ -18,7 +18,7 @@ export function AuthShell({ children }: Readonly<{ children: ReactNode }>): Reac
       <a href="#auth-content" className="skip-link">Skip to form</a>
       <div className={styles.canvas}>
         <header className={styles.header}>
-          <BrandLogo />
+          <BrandLogo href="/sign-in" />
           <AuthHeaderLink />
         </header>
         <main className={styles.main}>
