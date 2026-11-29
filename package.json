@@ -13,12 +13,16 @@
   },
   "dependencies": {
     "@fontsource/inter": "5.2.6",
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.2.18",
     "lucide-react": "0.468.0",
+    "mysql2": "^3.24.6",
     "next": "16.4.6",
     "react": "19.1.4",
     "react-dom": "19.1.4"
   },
   "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
     "@types/node": "22.18.0",
     "@types/react": "19.1.10",
     "@types/react-dom": "19.1.9",
