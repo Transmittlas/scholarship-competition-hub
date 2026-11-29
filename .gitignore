@@ -1,8 +1,8 @@
 node_modules/
-next-env.d.ts
 .next/
 out/
-.env*
-!.env.example
+dist/
+.env
+.env.local
 *.tsbuildinfo
-tmp/
+next-env.d.ts

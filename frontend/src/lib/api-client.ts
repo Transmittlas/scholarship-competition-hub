@@ -1,5 +1,5 @@
 type ApiRequest = Readonly<{
-  method: "GET" | "POST";
+  method: "GET" | "POST" | "PUT" | "PATCH" | "DELETE";
   path: string;
   body: string | undefined;
   signal: AbortSignal | undefined;

@@ -1,27 +1,17 @@
 {
-  "name": "match-campus",
-  "version": "0.1.0",
+  "name": "match",
   "private": true,
-  "engines": {
-    "node": ">=22.0.0"
-  },
+  "description": "MATCH: Next.js frontend (frontend/) and Fastify + PostgreSQL API (backend/) in one folder.",
+  "engines": { "node": ">=22.0.0" },
+  "workspaces": ["frontend", "backend"],
   "scripts": {
-    "dev": "next dev --hostname 127.0.0.1",
-    "build": "next build",
-    "start": "next start --hostname 127.0.0.1",
-    "typecheck": "next typegen && tsc --noEmit"
-  },
-  "dependencies": {
-    "@fontsource/inter": "5.2.6",
-    "lucide-react": "0.468.0",
-    "next": "16.4.6",
-    "react": "19.1.4",
-    "react-dom": "19.1.4"
-  },
-  "devDependencies": {
-    "@types/node": "22.18.0",
-    "@types/react": "19.1.10",
-    "@types/react-dom": "19.1.9",
-    "typescript": "5.9.2"
+    "setup": "node scripts/setup.mjs",
+    "dev": "node scripts/dev.mjs",
+    "dev:backend": "npm run dev -w backend",
+    "dev:frontend": "npm run dev -w frontend",
+    "migrate": "npm run migrate -w backend",
+    "seed": "npm run seed -w backend",
+    "typecheck": "npm run typecheck -w backend && npm run typecheck -w frontend",
+    "test": "npm run test -w backend"
   }
 }
