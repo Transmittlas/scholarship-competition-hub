@@ -3,19 +3,40 @@ import type { ContributorAccessResponse, ContributorRequestInput, EmailInput, Em
 
 /** POST /auth/sign-in sets an HttpOnly session cookie and returns { status: "authenticated", role: "student" | "contributor" }; the backend determines and authorizes the role. */
 export async function signIn(input: SignInInput): Promise<SignInResponse> {
-  const response: unknown = await requestApi({ method: "POST", path: "/auth/sign-in", body: JSON.stringify(input), signal: undefined });
-  if (typeof response !== "object" || response === null || !("status" in response) || response.status !== "authenticated"
-    || !("role" in response) || (response.role !== "student" && response.role !== "contributor")) {
-    throw new ApiResponseError("/auth/sign-in", response);
+  const response: unknown = await requestApi({
+    method: "POST",
+    path: "/api/auth/sign-in",
+    body: JSON.stringify(input),
+    signal: undefined,
+  });
+  if (
+    typeof response !== "object" ||
+    response === null ||
+    !("status" in response) ||
+    response.status !== "authenticated" ||
+    !("role" in response) ||
+    (response.role !== "student" && response.role !== "contributor")
+  ) {
+    throw new ApiResponseError("/api/auth/sign-in", response);
   }
   return { status: "authenticated", role: response.role };
 }
 
 /** POST /auth/sign-up returns { status: "verification_required" }; account verification is handled by email. */
 export async function registerStudent(input: RegistrationInput): Promise<void> {
-  const response: unknown = await requestApi({ method: "POST", path: "/auth/sign-up", body: JSON.stringify(input), signal: undefined });
-  if (typeof response !== "object" || response === null || !("status" in response) || response.status !== "verification_required") {
-    throw new ApiResponseError("/auth/sign-up", response);
+  const response: unknown = await requestApi({
+    method: "POST",
+    path: "/api/auth/sign-up",
+    body: JSON.stringify(input),
+    signal: undefined,
+  });
+  if (
+    typeof response !== "object" ||
+    response === null ||
+    !("status" in response) ||
+    response.status !== "verification_required"
+  ) {
+    throw new ApiResponseError("/api/auth/sign-up", response);
   }
 }
 
